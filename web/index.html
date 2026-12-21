@@ -1246,7 +1246,7 @@ function goTo(idx) {
   $("pageIndicator").textContent = (cur + 1) + " / " + total;
   $("btnPrev").disabled = cur === 0;
   $("btnNext").disabled = cur === total - 1;
-  $("stageWrap").classList.toggle("night-mode", cur === 5 || cur === 8);
+  $("stageWrap").classList.toggle("night-mode", cur === 8);
   $("btnNextInline").textContent = cur === total - 1 ? "回到首页 ↺" : "下一页 →";
   animateSlide(slides[cur]);
 }
