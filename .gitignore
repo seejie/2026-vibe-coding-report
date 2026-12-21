@@ -1,0 +1,14 @@
+# Binaries & release packages
+vibe-coding-2026
+vibe-coding-2026-check
+*.exe
+*.zip
+dist/
+pkg/
+fat/
+uploads/
+
+# Local preview & personal scan output
+preview/
+*.bak*
+.DS_Store
